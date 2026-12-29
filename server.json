@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.godimittry90/rankium",
+  "title": "Rankium",
+  "description": "Your website traffic, sources, advertising and search visibility, read by your AI assistant.",
+  "repository": {
+    "url": "https://github.com/godimittry90/rankium-mcp",
+    "source": "github"
+  },
+  "version": "0.8.2",
+  "websiteUrl": "https://rankium.io",
+  "icons": [
+    {
+      "src": "https://rankium.io/app-icon-1024.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rankium.io/mcp"
+    }
+  ]
+}
